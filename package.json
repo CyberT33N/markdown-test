@@ -1,0 +1,27 @@
+{
+  "name": "markdown-eslint-vscode-bug-reproduction",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for VS Code ESLint extension not showing diagnostics for .md files",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:md": "eslint test.md",
+    "lint:md:fix": "eslint test.md --fix"
+  },
+  "keywords": [
+    "eslint",
+    "markdown",
+    "vscode",
+    "bug-reproduction"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/markdown": "^7.4.0",
+    "eslint": "^9.36.0",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "jiti": "^2.6.1"
+  }
+}
